@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Terima Kasih - JFR2026</title>
+
+<!-- Redirect otomatis 7 detik -->
+<meta http-equiv="refresh" content="7;url=https://jfr2026.carrd.co">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:linear-gradient(135deg,#000,#111,#1a1a1a);
+    color:white;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:25px;
+}
+
+.container{
+    max-width:700px;
+    width:100%;
+    background:rgba(255,255,255,0.06);
+    border:1px solid rgba(255,255,255,0.08);
+    border-radius:22px;
+    padding:45px 30px;
+    text-align:center;
+    box-shadow:0 15px 50px rgba(0,0,0,0.45);
+}
+
+.icon{
+    font-size:70px;
+    margin-bottom:20px;
+}
+
+h1{
+    font-size:42px;
+    line-height:1.2;
+    margin-bottom:25px;
+    font-weight:bold;
+}
+
+p{
+    font-size:23px;
+    line-height:1.7;
+    color:#e7e7e7;
+    margin-bottom:18px;
+}
+
+.small{
+    font-size:22px;
+    font-weight:bold;
+    margin-top:25px;
+}
+
+.count{
+    color:#00ff99;
+}
+
+.btn{
+    display:block;
+    margin-top:35px;
+    text-decoration:none;
+    background:white;
+    color:#111;
+    font-size:26px;
+    font-weight:bold;
+    padding:18px;
+    border-radius:14px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.03);
+}
+
+.footer{
+    margin-top:25px;
+    font-size:20px;
+    color:#cfcfcf;
+}
+
+@media(max-width:600px){
+    h1{font-size:34px;}
+    p{font-size:20px;}
+    .btn{font-size:23px;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="icon">✅</div>
+
+<h1>Terima Kasih Telah Melakukan Pendaftaran Jakarta Running Festival 2026 (JFR2026)</h1>
+
+<p>
+Kami akan mengonfirmasi pendaftaran Anda melalui <b>E-mail Konfirmasi</b>.
+Silakan cek inbox maupun folder spam secara berkala.
+</p>
+
+<div class="small">
+Kembali ke Beranda dalam <span class="count" id="timer">7</span> detik
+</div>
+
+<a href="https://jfr2026.carrd.co" class="btn">
+BERANDA
+</a>
+
+<div class="footer">
+Anda akan diarahkan otomatis ke halaman utama.
+</div>
+
+</div>
+
+<script>
+let time = 7;
+
+setInterval(function(){
+   time--;
+   if(time >= 0){
+      document.getElementById("timer").innerText = time;
+   }
+},1000);
+</script>
+
+</body>
+</html>
